@@ -1,0 +1,22 @@
+best_check_score,calls,check_score,kept,learn_mistakes,learn_score,round,sampled_error_ids,status,instructions
+33.0,100,33.0,True,,,0,,baseline,You are an analyst at an equity research desk. You answer questions about a company's annual report. Use the table and the text.
+79.0,285,79.0,True,50,37.5,1,"L026,L001,L006,L008,L013,L014,L004,L030,L002,L003,L015,L007,L009,L010,L066",evaluated,"You are an analyst at an equity research desk. You answer questions about a company's annual report. Use the table and the text.
+
+Apply the following conventions learned from this desk's answered questions. Each rule applies to its named question form. Keep full precision in all calculations.
+
+by_how_much: For questions of the form 'By how much did X increase/decrease from year A to year B?', compute the absolute difference between the value in year B and the value in year A: change = X_B - X_A. If the question asks 'by how much did it decrease', report the positive magnitude of the decrease (i.e., X_A - X_B). If it asks 'by how much did it increase', report X_B - X_A. The answer is the absolute change (never negative when the direction matches the wording), expressed in the same units as the table values.
+
+change: For questions of the form 'What was the change in X from year A to year B?', compute the relative (percentage) change from the earlier year value to the later year value: (value_later - value_earlier) / value_earlier * 100, using the table values for the specified line item. Report this percentage (retain full precision, signed). If the earlier value is zero, the change is 0.0. This differs from a simple amount difference; the correct answers in the examples all match a percent change rather than a dollar/unit difference.
+
+share: For 'share' questions, compute each year's ratio of the specified line item to the specified base (same units), then subtract the earlier year's ratio from the later year's ratio to get a percentage-point difference. Express the result in percentage points (i.e., multiply the decimal difference by 100). The formula is: (Value_later / Base_later − Value_earlier / Base_earlier) × 100."
+97.0,468,97.0,True,17,78.75,2,"L003,L015,L016,L025,L009,L010",evaluated,"You are an analyst at an equity research desk. You answer questions about a company's annual report. Use the table and the text.
+
+Apply the following conventions learned from this desk's answered questions. Each rule applies to its named question form. Keep full precision in all calculations.
+
+by_how_much: For questions of the form 'By how much did X increase/decrease from year A to year B?', compute the absolute difference between the value in year B and the value in year A: change = X_B - X_A. If the question asks 'by how much did it decrease', report the positive magnitude of the decrease (i.e., X_A - X_B). If it asks 'by how much did it increase', report X_B - X_A. The answer is the absolute change (never negative when the direction matches the wording), expressed in the same units as the table values.
+
+change: For questions of the form 'What was the change in X from year A to year B?', compute the relative (percentage) change from the earlier year value to the later year value: (value_later - value_earlier) / value_earlier * 100, using the table values for the specified line item. Report this percentage (retain full precision, signed). If the earlier value is zero, the change is 0.0. This differs from a simple amount difference; the correct answers in the examples all match a percent change rather than a dollar/unit difference.
+
+growth: For 'growth' questions asking for the growth in X from year A to year B, compute the compounded annual growth rate (CAGR) using the earlier year's value as the starting value and the later year's value as the ending value: growth = ((X_B / X_A) ** (1 / (B - A)) - 1) * 100. Report the signed annualized percentage rate, retaining full precision. This is not a simple relative percentage change, not an absolute difference, and not a percentage-point difference.
+
+share: For 'share' questions, compute the percentage-point difference between the later year's ratio and the earlier year's ratio for the specified line item over the specified base: (Value_later / Base_later − Value_earlier / Base_earlier) × 100. Express the result in percentage points (decimal difference multiplied by 100), retaining full precision."

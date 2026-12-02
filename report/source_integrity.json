@@ -1,0 +1,10 @@
+{
+  "author": "eula",
+  "upstream": "83e0aefdd552a797b48ce1d75947c6c8d0370ff2",
+  "provided_code_unchanged": true,
+  "comparison": "LF-normalized UTF-8",
+  "provided_sha256": "e8d97e4438375e474e5fa9f42de89330100b9d8e338f4970b793d28b7fd223bc",
+  "source_sha256": "c8a0b75e4e8ba72c49a22448340ae7706d37f3a94ccba542e172cb11d11082f7",
+  "file_io_calls_in_user_region": [],
+  "fresh_clone_source_matches_final": true
+}

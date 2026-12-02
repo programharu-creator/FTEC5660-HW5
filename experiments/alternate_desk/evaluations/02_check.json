@@ -1,0 +1,299 @@
+{
+  "author": "eula",
+  "evaluation": 2,
+  "phase": "check",
+  "accuracy": 66.66666666666667,
+  "calls": 36,
+  "seconds": 2.5160000000032596,
+  "instructions": "You are an analyst at an equity research desk. You answer questions about a company's annual report. Use the table and the text.\n\nApply the following conventions learned from this desk's answered questions. Each rule applies to its named question form. Keep full precision in all calculations.\n\ngrowth: For growth questions, compute the relative change from the starting year to the ending year as a percentage: growth = ((EndValue - StartValue) / StartValue) * 100. Use the named variables as they appear in the table, e.g., Revenue_2022 and Revenue_2020.\n\nratio: For ratio questions, compute the ratio as (numerator / denominator) * 100, expressing the result as a percentage. Use the values from the specified year column and the two named line items.\n\nshare: For a 'share' change question, compute the metric as a percentage of the base in each year, then take the difference between the later year and the earlier year, and multiply by 100 to express the change in percentage points. Formula: ((Cash_later / Assets_later) - (Cash_earlier / Assets_earlier)) * 100.",
+  "rows": [
+    {
+      "id": "C000",
+      "question": "What was the change in Costs from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 868 | 752 | 724\nCosts | 228 | 294 | 376\nCash | 188 | 281 | 120\nAssets | 1380 | 1114 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -22.448979591836736,
+      "correct_answer": -66,
+      "correct": 0
+    },
+    {
+      "id": "C001",
+      "question": "What was the growth in Revenue from 2020 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 650 | 550 | 456\nCosts | 185 | 264 | 365\nCash | 149 | 231 | 120\nAssets | 1256 | 1257 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 42.54385964912281,
+      "correct_answer": 42.54385964912281,
+      "correct": 1
+    },
+    {
+      "id": "C002",
+      "question": "How did Cash as a share of Assets change from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 388 | 418 | 457\nCosts | 242 | 323 | 318\nCash | 174 | 214 | 120\nAssets | 1325 | 1169 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -5.174169181851932,
+      "correct_answer": -5.174169181851932,
+      "correct": 1
+    },
+    {
+      "id": "C003",
+      "question": "By how much did Costs decrease from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 312 | 339 | 374\nCosts | 234 | 279 | 278\nCash | 107 | 180 | 120\nAssets | 1205 | 1365 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -16.129032258064516,
+      "correct_answer": -45,
+      "correct": 0
+    },
+    {
+      "id": "C004",
+      "question": "What was the average Revenue over 2021 and 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 575 | 572 | 637\nCosts | 251 | 323 | 352\nCash | 122 | 155 | 120\nAssets | 1465 | 1468 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 573.5,
+      "correct_answer": 573.5,
+      "correct": 1
+    },
+    {
+      "id": "C005",
+      "question": "What was the ratio of Cash to Assets in 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 479 | 426 | 308\nCosts | 236 | 329 | 315\nCash | 153 | 234 | 120\nAssets | 1188 | 1179 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 12.878787878787879,
+      "correct_answer": 12.878787878787879,
+      "correct": 1
+    },
+    {
+      "id": "C006",
+      "question": "What was the change in Costs from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 144 | 194 | 219\nCosts | 367 | 306 | 343\nCash | 257 | 151 | 120\nAssets | 1271 | 1363 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 19.934640522875817,
+      "correct_answer": 61,
+      "correct": 0
+    },
+    {
+      "id": "C007",
+      "question": "What was the growth in Revenue from 2020 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 255 | 310 | 367\nCosts | 428 | 342 | 263\nCash | 213 | 153 | 120\nAssets | 1438 | 1186 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -30.517711171662125,
+      "correct_answer": -30.517711171662125,
+      "correct": 1
+    },
+    {
+      "id": "C008",
+      "question": "How did Cash as a share of Assets change from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 480 | 363 | 406\nCosts | 390 | 344 | 304\nCash | 195 | 259 | 120\nAssets | 1383 | 1171 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -8.01806491290793,
+      "correct_answer": -8.01806491290793,
+      "correct": 1
+    },
+    {
+      "id": "C009",
+      "question": "By how much did Costs increase from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 787 | 706 | 589\nCosts | 363 | 279 | 350\nCash | 261 | 261 | 120\nAssets | 1175 | 1233 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 30.107526881720432,
+      "correct_answer": 84,
+      "correct": 0
+    },
+    {
+      "id": "C010",
+      "question": "What was the average Revenue over 2021 and 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 510 | 381 | 275\nCosts | 379 | 306 | 212\nCash | 210 | 144 | 120\nAssets | 1346 | 1165 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 445.5,
+      "correct_answer": 445.5,
+      "correct": 1
+    },
+    {
+      "id": "C011",
+      "question": "What was the ratio of Cash to Assets in 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 706 | 596 | 638\nCosts | 341 | 276 | 267\nCash | 189 | 164 | 120\nAssets | 1038 | 1063 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 18.20809248554913,
+      "correct_answer": 18.20809248554913,
+      "correct": 1
+    },
+    {
+      "id": "C012",
+      "question": "What was the change in Costs from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 432 | 438 | 491\nCosts | 233 | 301 | 358\nCash | 108 | 102 | 120\nAssets | 1269 | 1321 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -22.591362126245848,
+      "correct_answer": -68,
+      "correct": 0
+    },
+    {
+      "id": "C013",
+      "question": "What was the growth in Revenue from 2020 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 596 | 521 | 521\nCosts | 209 | 281 | 397\nCash | 174 | 156 | 120\nAssets | 1004 | 1000 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 14.39539347408829,
+      "correct_answer": 14.39539347408829,
+      "correct": 1
+    },
+    {
+      "id": "C014",
+      "question": "How did Cash as a share of Assets change from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 695 | 576 | 515\nCosts | 278 | 339 | 329\nCash | 231 | 267 | 120\nAssets | 1135 | 1484 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 2.3605091608582596,
+      "correct_answer": 2.3605091608582596,
+      "correct": 1
+    },
+    {
+      "id": "C015",
+      "question": "By how much did Costs decrease from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 308 | 360 | 393\nCosts | 273 | 328 | 211\nCash | 276 | 296 | 120\nAssets | 1011 | 1000 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -16.76829268292683,
+      "correct_answer": -55,
+      "correct": 0
+    },
+    {
+      "id": "C016",
+      "question": "What was the average Revenue over 2021 and 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 522 | 463 | 519\nCosts | 233 | 296 | 227\nCash | 106 | 223 | 120\nAssets | 1052 | 1396 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 492.5,
+      "correct_answer": 492.5,
+      "correct": 1
+    },
+    {
+      "id": "C017",
+      "question": "What was the ratio of Cash to Assets in 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 605 | 522 | 526\nCosts | 217 | 310 | 262\nCash | 141 | 210 | 120\nAssets | 1462 | 1032 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 9.644322845417237,
+      "correct_answer": 9.644322845417237,
+      "correct": 1
+    },
+    {
+      "id": "C018",
+      "question": "What was the change in Costs from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 780 | 670 | 605\nCosts | 306 | 260 | 304\nCash | 189 | 107 | 120\nAssets | 1060 | 1074 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 17.692307692307693,
+      "correct_answer": 46,
+      "correct": 0
+    },
+    {
+      "id": "C019",
+      "question": "What was the growth in Revenue from 2020 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 581 | 484 | 554\nCosts | 412 | 340 | 323\nCash | 172 | 233 | 120\nAssets | 1462 | 1147 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 4.873646209386282,
+      "correct_answer": 4.873646209386282,
+      "correct": 1
+    },
+    {
+      "id": "C020",
+      "question": "How did Cash as a share of Assets change from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 298 | 251 | 296\nCosts | 363 | 303 | 261\nCash | 262 | 294 | 120\nAssets | 1428 | 1487 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -1.4240127792879114,
+      "correct_answer": -1.4240127792879114,
+      "correct": 1
+    },
+    {
+      "id": "C021",
+      "question": "By how much did Costs increase from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 635 | 487 | 427\nCosts | 363 | 266 | 231\nCash | 172 | 276 | 120\nAssets | 1233 | 1293 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 36.46616541353384,
+      "correct_answer": 97,
+      "correct": 0
+    },
+    {
+      "id": "C022",
+      "question": "What was the average Revenue over 2021 and 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 936 | 833 | 789\nCosts | 400 | 327 | 231\nCash | 235 | 192 | 120\nAssets | 1049 | 1111 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 884.5,
+      "correct_answer": 884.5,
+      "correct": 1
+    },
+    {
+      "id": "C023",
+      "question": "What was the ratio of Cash to Assets in 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 438 | 347 | 247\nCosts | 352 | 289 | 358\nCash | 172 | 181 | 120\nAssets | 1449 | 1039 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 11.870255348516217,
+      "correct_answer": 11.870255348516217,
+      "correct": 1
+    },
+    {
+      "id": "C024",
+      "question": "What was the change in Costs from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 491 | 457 | 469\nCosts | 258 | 331 | 205\nCash | 273 | 253 | 120\nAssets | 1389 | 1373 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -22.054380664652566,
+      "correct_answer": -73,
+      "correct": 0
+    },
+    {
+      "id": "C025",
+      "question": "What was the growth in Revenue from 2020 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 272 | 297 | 316\nCosts | 217 | 262 | 365\nCash | 130 | 139 | 120\nAssets | 1375 | 1295 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -13.924050632911392,
+      "correct_answer": -13.924050632911392,
+      "correct": 1
+    },
+    {
+      "id": "C026",
+      "question": "How did Cash as a share of Assets change from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 371 | 316 | 227\nCosts | 208 | 280 | 258\nCash | 126 | 104 | 120\nAssets | 1149 | 1028 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 0.8493259237435367,
+      "correct_answer": 0.8493259237435367,
+      "correct": 1
+    },
+    {
+      "id": "C027",
+      "question": "By how much did Costs decrease from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 608 | 653 | 581\nCosts | 293 | 349 | 322\nCash | 143 | 226 | 120\nAssets | 1265 | 1457 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -16.045845272206304,
+      "correct_answer": -56,
+      "correct": 0
+    },
+    {
+      "id": "C028",
+      "question": "What was the average Revenue over 2021 and 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 771 | 695 | 630\nCosts | 204 | 285 | 304\nCash | 261 | 229 | 120\nAssets | 1096 | 1245 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 733.0,
+      "correct_answer": 733.0,
+      "correct": 1
+    },
+    {
+      "id": "C029",
+      "question": "What was the ratio of Cash to Assets in 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 645 | 689 | 663\nCosts | 181 | 273 | 250\nCash | 253 | 294 | 120\nAssets | 1018 | 1338 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 24.85265225933202,
+      "correct_answer": 24.85265225933202,
+      "correct": 1
+    },
+    {
+      "id": "C030",
+      "question": "What was the change in Costs from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 729 | 660 | 664\nCosts | 331 | 286 | 333\nCash | 262 | 176 | 120\nAssets | 1279 | 1435 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 15.734265734265735,
+      "correct_answer": 45,
+      "correct": 0
+    },
+    {
+      "id": "C031",
+      "question": "What was the growth in Revenue from 2020 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 362 | 388 | 349\nCosts | 428 | 335 | 241\nCash | 236 | 126 | 120\nAssets | 1024 | 1266 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 3.7249283667621778,
+      "correct_answer": 3.7249283667621778,
+      "correct": 1
+    },
+    {
+      "id": "C032",
+      "question": "How did Cash as a share of Assets change from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 461 | 470 | 442\nCosts | 327 | 278 | 340\nCash | 122 | 193 | 120\nAssets | 1282 | 1345 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": -4.8330617239559475,
+      "correct_answer": -4.8330617239559475,
+      "correct": 1
+    },
+    {
+      "id": "C033",
+      "question": "By how much did Costs increase from 2021 to 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 252 | 188 | 204\nCosts | 342 | 253 | 399\nCash | 172 | 120 | 120\nAssets | 1016 | 1466 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 35.177865612648226,
+      "correct_answer": 89,
+      "correct": 0
+    },
+    {
+      "id": "C034",
+      "question": "What was the average Revenue over 2021 and 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 729 | 681 | 690\nCosts | 350 | 289 | 354\nCash | 285 | 246 | 120\nAssets | 1386 | 1464 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 705.0,
+      "correct_answer": 705.0,
+      "correct": 1
+    },
+    {
+      "id": "C035",
+      "question": "What was the ratio of Cash to Assets in 2022?",
+      "report": "TABLE\n | 2022 | 2021 | 2020\nRevenue | 729 | 711 | 771\nCosts | 402 | 335 | 297\nCash | 217 | 236 | 120\nAssets | 1053 | 1247 | 1300\n\nTEXT\n[1] Amounts are in millions. These are synthetic figures for validation.",
+      "model_answer": 20.60778727445394,
+      "correct_answer": 20.60778727445394,
+      "correct": 1
+    }
+  ]
+}

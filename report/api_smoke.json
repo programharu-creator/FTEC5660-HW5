@@ -1,0 +1,8 @@
+{
+  "author": "eula",
+  "model": "deepseek-v4-flash",
+  "calls": 1,
+  "answer": 110.0,
+  "input_tokens": 191,
+  "output_tokens": 20
+}

@@ -6,3 +6,6 @@
 *.svg text eol=lf
 *.csv -text
 *.pdf binary
+best_instructions.txt -text
+experiments/** -text
+report/** -text

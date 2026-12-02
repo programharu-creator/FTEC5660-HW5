@@ -1,0 +1,63 @@
+{
+  "author": "eula",
+  "model": "deepseek-v4-flash",
+  "exit_code": 0,
+  "source_sha256": "a92fa733fe2eb37be9261a326c5eb606aa2278aaa5a40043285dd949a9b81e20",
+  "elapsed_seconds": 40.53100000000268,
+  "evaluations": [
+    {
+      "author": "eula",
+      "evaluation": 0,
+      "phase": "check",
+      "accuracy": 34.0,
+      "calls": 100,
+      "seconds": 4.687000000005355
+    },
+    {
+      "author": "eula",
+      "evaluation": 1,
+      "phase": "learn",
+      "accuracy": 36.25,
+      "calls": 80,
+      "seconds": 3.9689999999973224
+    },
+    {
+      "author": "eula",
+      "evaluation": 2,
+      "phase": "check",
+      "accuracy": 79.0,
+      "calls": 100,
+      "seconds": 4.735000000000582
+    },
+    {
+      "author": "eula",
+      "evaluation": 3,
+      "phase": "learn",
+      "accuracy": 80.0,
+      "calls": 80,
+      "seconds": 3.937999999994645
+    },
+    {
+      "author": "eula",
+      "evaluation": 4,
+      "phase": "test",
+      "accuracy": 80.0,
+      "calls": 100,
+      "seconds": 5.0
+    }
+  ],
+  "models": [
+    {
+      "phase": "improve",
+      "calls": 370,
+      "input_tokens": 326788,
+      "output_tokens": 14460
+    },
+    {
+      "phase": "test",
+      "calls": 100,
+      "input_tokens": 104598,
+      "output_tokens": 3304
+    }
+  ]
+}

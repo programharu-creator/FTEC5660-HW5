@@ -1,0 +1,40 @@
+{
+  "author": "eula",
+  "runs": [
+    {
+      "run": "alternate_desk",
+      "calls": 224,
+      "input_tokens": 95501,
+      "output_tokens": 7086
+    },
+    {
+      "run": "final_public",
+      "calls": 470,
+      "input_tokens": 431386,
+      "output_tokens": 17764
+    },
+    {
+      "run": "fresh_clone",
+      "calls": 648,
+      "input_tokens": 624112,
+      "output_tokens": 22174
+    },
+    {
+      "run": "measured_public",
+      "calls": 385,
+      "input_tokens": 336597,
+      "output_tokens": 12954
+    },
+    {
+      "run": "public_run",
+      "calls": 564,
+      "input_tokens": 693689,
+      "output_tokens": 22678
+    }
+  ],
+  "smoke_calls": 1,
+  "all_recorded_calls": 2292,
+  "input_tokens": 2181476,
+  "output_tokens": 82676,
+  "billing": "Recorded usage; provider billing is not estimated."
+}
