@@ -1,6 +1,8 @@
+# Author: eula
 .env
+.env.*
+!.env.example
 .venv/
 __pycache__/
-best_instructions.txt
-history.csv
-results.csv
+.cache/
+.pytest_cache/
