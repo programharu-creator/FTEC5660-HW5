@@ -2,7 +2,7 @@
   "author": "eula",
   "student": "SANG Yuchen",
   "student_id": "1155262204",
-  "stage": "ready_to_publish",
+  "stage": "published_ready_for_course_submission",
   "github_url": "https://github.com/programharu-creator/FTEC5660-HW5",
   "visibility": "public",
   "final_public_correct": 97,
@@ -14,7 +14,9 @@
   "reflection_pdf": "REFLECTION.pdf",
   "deadline": "2026-12-24T23:59:00+08:00",
   "pending": [
-    "Publish the public fork.",
     "Review the final files and submit the GitHub link on Blackboard."
-  ]
+  ],
+  "github_published": true,
+  "github_fork": true,
+  "github_visibility": "public"
 }
